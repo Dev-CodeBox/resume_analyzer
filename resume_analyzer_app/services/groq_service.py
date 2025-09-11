@@ -25,7 +25,7 @@ def analyze_with_groq(extracted_text: str) -> dict:
 
     try:
         response = client.chat.completions.create(
-            model="llama3-8b-8192",  # Groq free model
+            model="llama-3.1-8b-instant",  # ✅ Free + instant mode
             messages=[{"role": "user", "content": prompt}],
             temperature=0.2,
         )
